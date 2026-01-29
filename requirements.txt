@@ -1,0 +1,8 @@
+streamlit==1.31.0
+requests==2.31.0
+pandas==2.1.4
+plotly==5.18.0
+openai==0.28.1
+pycountry==23.12.11
+python-dotenv==1.0.0
+
